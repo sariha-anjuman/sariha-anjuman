@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sariha 👋
 
-<!--
-**sariha-anjuman/sariha-anjuman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 Revenue Assurance & Data Analytics Professional (7+ years experience)  
+🔹 Skilled in SQL | Python | Tableau | Linux | Automation  
+🔹 Passionate about data validation, migration controls & visualization  
 
-Here are some ideas to get you started:
+## 💼 Featured Projects
+- 📊 **CDR Validation Automation** – Python script to detect unexpected values post-migration.  
+- 📈 **Revenue Dashboard (Tableau)** – Monthly margin analysis per vendor.  
+- 🐍 **Python Automation** – Automated UAT log reconciliation.  
+- 🗃️ **SQL Controls** – Sample-based control checks for data consistency.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 **Connect:** [LinkedIn] https://www.linkedin.com/in/sariha-anjuman/
